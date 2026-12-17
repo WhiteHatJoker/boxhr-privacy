@@ -29,17 +29,25 @@ This policy covers both apps.</p>
 </ul>
 
 <h2>Where it's stored</h2>
-<p>All of this stays on your own devices. The watch keeps a permanent local copy of every workout.
-The phone app writes each workout to Android's <strong>Health Connect</strong> — a system-level data
-store built into Android, not something Box HR runs or controls. Health Connect, in turn, is only
-readable by other apps you separately grant permission to (for example, Samsung Health) — Box HR has
-no part in that and cannot see or control what those apps do with it.</p>
+<p>All of this stays on your own devices. The watch keeps a permanent local copy of every workout,
+and sends finished workouts to the Box HR phone app on your own phone.</p>
+
+<h2>Health Connect (only if you allow it)</h2>
+<p>If you give Box HR permission in Android's <strong>Health Connect</strong>, the phone app writes each
+finished workout there: the exercise session, heart-rate samples and the calorie estimate. Box HR only
+writes to Health Connect; it never reads your other health data from it. If you don't grant that
+permission, nothing is written to Health Connect.</p>
+<p>Health Connect is a data store built into Android, not something Box HR runs or controls. Other apps
+can read what Box HR writes there only if you separately give them permission (for example, Samsung
+Health). Box HR cannot see or control what those apps do with it. You can revoke Box HR's access, or
+any other app's, at any time in Health Connect's settings.</p>
 
 <h2>What Box HR does NOT do</h2>
 <ul>
   <li>No account system, no sign-up, no Box HR servers that your workout data passes through.</li>
   <li>No analytics, no crash reporting, no advertising SDKs of any kind.</li>
-  <li>Nothing is sold or shared with third parties.</li>
+  <li>Your data is never sold, and Box HR never sends it to any third party. The only place it hands
+    data to is Health Connect on your own phone, and only after you allow it (see above).</li>
 </ul>
 
 <h2>Optional third-party connection (Strava)</h2>
@@ -50,8 +58,16 @@ app pending a policy change on Strava's side — see the app's Help screen or Se
 status.)</p>
 
 <h2>Deleting your data</h2>
-<p>Deleting a workout in the app also attempts to remove the matching entry from Health Connect.
-Uninstalling either app removes its locally stored data from that device.</p>
+<p>Box HR has no servers, so all your data is on your own devices and you can delete it yourself:</p>
+<ul>
+  <li><strong>One workout:</strong> delete it from the workout list in the phone app. This also removes
+    the matching entry from Health Connect. The watch keeps its own copy of your history until you
+    uninstall the watch app.</li>
+  <li><strong>Data already in Health Connect:</strong> open Health Connect in your phone's settings, go to
+    Box HR, and delete its data or remove its access.</li>
+  <li><strong>Everything:</strong> uninstall Box HR from the watch and the phone. This deletes all the
+    workouts and profile info stored by the app on each device.</li>
+</ul>
 
 <h2>Contact</h2>
 <p>Questions about this policy: <strong>rkhudoyberdiev@gmail.com</strong></p>
